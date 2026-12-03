@@ -26,177 +26,171 @@
       background-color: var(--bg-color);
       color: var(--text-main);
       line-height: 1.6;
-      padding: 24px 16px 60px;
+      padding: 24px 16px 48px;
     }
 
     .container {
-      max-width: 920px;
+      max-width: 960px;
       margin: 0 auto;
     }
 
     header {
       text-align: center;
-      padding: 28px 16px 36px;
-      border-bottom: 1px solid var(--border-color);
+      padding: 36px 20px;
+      background: linear-gradient(145deg, #151822, #0e1017);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
       margin-bottom: 32px;
     }
 
-    .avatar {
-      width: 124px;
-      height: 124px;
+    .profile-img {
+      width: 112px;
+      height: 112px;
       border-radius: 50%;
       object-fit: cover;
       border: 3px solid var(--accent);
-      margin-bottom: 16px;
-      background-color: var(--card-bg);
+      margin-bottom: 14px;
     }
 
     h1 {
-      font-size: 1.85rem;
-      color: var(--text-main);
+      font-size: 1.8rem;
       margin-bottom: 6px;
     }
 
     .subtitle {
       color: var(--accent);
       font-weight: 600;
-      margin-bottom: 14px;
+      margin-bottom: 10px;
     }
 
     .bio {
-      max-width: 640px;
-      margin: 0 auto;
       color: var(--text-muted);
-      font-size: 0.98rem;
-    }
-
-    section {
-      margin-bottom: 36px;
+      max-width: 620px;
+      margin: 0 auto;
+      font-size: 0.96rem;
     }
 
     h2 {
       font-size: 1.35rem;
-      color: var(--accent);
       margin-bottom: 16px;
-      padding-bottom: 6px;
+      color: var(--accent);
       border-bottom: 1px solid var(--border-color);
+      padding-bottom: 8px;
     }
 
-    .diploma-box {
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-bottom: 36px;
+    }
+
+    .card {
       background-color: var(--card-bg);
       border: 1px solid var(--border-color);
-      border-radius: 12px;
-      padding: 18px 20px;
+      border-radius: 14px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
     }
 
-    .diploma-title {
-      font-size: 1.08rem;
-      font-weight: 700;
-      color: var(--text-main);
-      margin-bottom: 4px;
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
     }
 
-    .diploma-meta {
+    .card p {
       color: var(--text-muted);
       font-size: 0.92rem;
     }
 
-    .certs-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 16px;
-    }
-
-    .cert-card {
-      background-color: var(--card-bg);
-      border: 1px solid var(--border-color);
-      border-radius: 12px;
-      overflow: hidden;
-      padding: 10px;
-    }
-
-    .cert-card img {
-      width: 100%;
-      height: auto;
-      border-radius: 8px;
-      display: block;
-    }
-
-    .project-card {
-      background-color: var(--card-bg);
-      border: 1px solid var(--border-color);
-      border-radius: 12px;
-      padding: 20px;
-    }
-
-    .project-card h3 {
-      font-size: 1.2rem;
-      margin-bottom: 8px;
-    }
-
-    .project-card p {
-      color: var(--text-muted);
-      margin-bottom: 16px;
-      font-size: 0.95rem;
-    }
-
     .btn {
       display: inline-block;
+      text-align: center;
+      text-decoration: none;
       background-color: var(--accent);
       color: #0b0c10;
-      text-decoration: none;
       font-weight: 700;
-      padding: 10px 20px;
-      border-radius: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
       transition: background-color 0.2s ease;
     }
 
     .btn:hover {
       background-color: var(--accent-hover);
     }
+
+    .certs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+
+    .certs-grid img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--border-color);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      margin-top: 36px;
+      font-size: 0.88rem;
+    }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <img src="my-photo.jpg" alt="Eng. Ahmed Mady" class="avatar" />
+      <img src="my-photo.jpg" alt="Eng. Ahmed Mady" class="profile-img" />
       <h1>Eng. Ahmed Mady</h1>
       <div class="subtitle">Front-End Web Developer (HTML &amp; CSS)</div>
       <p class="bio">
-        Building clean, responsive web interfaces and practical front-end projects with continuous focus on layout precision and user experience.
+        Building clean, responsive, and practical web interfaces with HTML and CSS.
       </p>
     </header>
 
     <section>
-      <h2>Professional Diploma</h2>
-      <div class="diploma-box">
-        <div class="diploma-title">Online Professional Diploma in Web Development</div>
-        <div class="diploma-meta">Completed in 2026 &bull; Front-End &amp; Web Foundations</div>
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="card">
+          <div>
+            <h3>AM Cafe</h3>
+            <p>Concept cafe landing page designed with modern dark styling and structured sections.</p>
+          </div>
+          <a href="Caffe.html" class="btn">Open AM Cafe</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <h3>Mady Gym &amp; Fitness Tracker</h3>
+            <p>Workout split, weight target tracker, and high-protein meal guide built for daily consistency.</p>
+          </div>
+          <a href="Fitness.html" class="btn">Open Fitness Tracker</a>
+        </div>
       </div>
     </section>
 
     <section>
       <h2>Certificates</h2>
       <div class="certs-grid">
-        <div class="cert-card"><img src="cert1.jpg" alt="Certificate 1" /></div>
-        <div class="cert-card"><img src="cert2.jpg" alt="Certificate 2" /></div>
-        <div class="cert-card"><img src="cert3.jpg" alt="Certificate 3" /></div>
-        <div class="cert-card"><img src="cert4.jpg" alt="Certificate 4" /></div>
-        <div class="cert-card"><img src="cert5.jpg" alt="Certificate 5" /></div>
-        <div class="cert-card"><img src="cert6.jpg" alt="Certificate 6" /></div>
+        <img src="cert1.jpg" alt="Certificate 1" />
+        <img src="cert2.jpg" alt="Certificate 2" />
+        <img src="cert3.jpg" alt="Certificate 3" />
+        <img src="cert4.jpg" alt="Certificate 4" />
+        <img src="cert5.jpg" alt="Certificate 5" />
+        <img src="cert6.jpg" alt="Certificate 6" />
       </div>
     </section>
 
-    <section>
-      <h2>Featured Project</h2>
-      <div class="project-card">
-        <h3>AM Cafe</h3>
-        <p>
-          Concept cafe web page designed and built with HTML and CSS.
-        </p>
-        <a href="Caffe.html" class="btn">Open AM Cafe</a>
-      </div>
-    </section>
+    <footer>
+      Eng. Ahmed Mady — Portfolio
+    </footer>
   </div>
 </body>
 </html>
