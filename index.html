@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eng/Ahmed Nayal Abdelbaki Mady — Portfolio</title>
+  <style>
+    :root {
+      --bg-main: #0f0d0a;
+      --bg-card: #191510;
+      --bg-card-soft: #201b14;
+      --gold: #d49b35;
+      --gold-light: #e5b55a;
+      --text-main: #f4efe6;
+      --text-muted: #b8afa0;
+      --border-color: rgba(212, 155, 53, 0.24);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Tahoma, Arial, sans-serif;
+      line-height: 1.6;
+      padding: 20px 14px 40px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: linear-gradient(180deg, var(--bg-card) 0%, #14110c 100%);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      padding: 22px 18px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .hero {
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: rgba(212, 155, 53, 0.14);
+      border: 1px solid rgba(212, 155, 53, 0.45);
+      color: var(--gold-light);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .profile-photo {
+      width: 96px;
+      height: 96px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      margin: 0 auto 12px;
+      display: block;
+    }
+
+    h1 {
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .arabic-name {
+      direction: rtl;
+      font-size: 1.05rem;
+      color: var(--gold-light);
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .bio {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      color: var(--gold-light);
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+
+    .diploma-box {
+      background-color: var(--bg-card-soft);
+      border: 1px solid rgba(212, 155, 53, 0.28);
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+    }
+
+    .diploma-box h3 {
+      font-size: 1.02rem;
+      color: var(--text-main);
+      margin-bottom: 3px;
+    }
+
+    .diploma-box p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .certs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .cert-box {
+      background-color: var(--bg-card-soft);
+      border: 1px solid rgba(212, 155, 53, 0.22);
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .cert-img {
+      width: 100%;
+      height: 175px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid rgba(212, 155, 53, 0.25);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .cert-box h3 {
+      font-size: 0.98rem;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .cert-box p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .verify-link {
+      display: inline-block;
+      color: var(--gold-light);
+      font-size: 0.84rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .verify-link:hover {
+      text-decoration: underline;
+    }
+
+    .project-box {
+      background-color: var(--bg-card-soft);
+      border: 1px solid rgba(212, 155, 53, 0.25);
+      border-left: 4px solid var(--gold);
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .project-box p {
+      color: var(--text-main);
+      font-size: 0.95rem;
+      margin-bottom: 14px;
+    }
+
+    .project-box p span {
+      direction: rtl;
+      display: inline-block;
+      color: var(--text-muted);
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--gold);
+      color: #141009;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 10px 18px;
+      border-radius: 10px;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--gold-light);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      margin-top: 22px;
+      direction: rtl;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="card hero">
+      <div class="badge">Eng/Ahmed Nayal Abdelbaki Mady</div>
+      <img src="my-photo.jpg" alt="Ahmed Nayal Abdelbaki Mady" class="profile-photo" onerror="this.style.display='none'" />
+      <h1>Eng/Ahmed Nayal Abdelbaki Mady</h1>
+      <div class="arabic-name">أحمد نايل عبد الباقي ماضي</div>
+      <p class="bio">Web Designer building clean and responsive websites with HTML &amp; CSS.</p>
+    </section>
+
+    <section class="card" id="certificates">
+      <h2>Certificates</h2>
+
+      <div class="diploma-box">
+        <h3>Professional Diploma</h3>
+        <p>Diploma</p>
+      </div>
+
+      <div class="certs-grid">
+        <div class="cert-box">
+          <div>
+            <a href="web-design/cert1.jpg" target="_blank">
+              <img src="web-design/cert1.jpg" alt="Certificate 1" class="cert-img" />
+            </a>
+            <h3>Legacy Responsive Web Design V8</h3>
+            <p>freeCodeCamp • November 2026</p>
+          </div>
+          <a href="https://freecodecamp.org/certification/fcc-dcdd923a-a8d8-4551-b71b-2d70c0d53fe4/responsive-web-design" target="_blank" class="verify-link">
+            Official Verification 🔗
+          </a>
+        </div>
+
+        <div class="cert-box">
+          <div>
+            <a href="web-design/cert2.jpg" target="_blank">
+              <img src="web-design/cert2.jpg" alt="Certificate 2" class="cert-img" />
+            </a>
+            <h3>Certificate 2</h3>
+            <p>Certified Track</p>
+          </div>
+        </div>
+
+        <div class="cert-box">
+          <div>
+            <a href="web-design/cert3.jpg" target="_blank">
+              <img src="web-design/cert3.jpg" alt="Certificate 3" class="cert-img" />
+            </a>
+            <h3>Certificate 3</h3>
+            <p>Certified Track</p>
+          </div>
+        </div>
+
+        <div class="cert-box">
+          <div>
+            <a href="web-design/cert4.jpg" target="_blank">
+              <img src="web-design/cert4.jpg" alt="Certificate 4" class="cert-img" />
+            </a>
+            <h3>Certificate 4</h3>
+            <p>Certified Track</p>
+          </div>
+        </div>
+
+        <div class="cert-box">
+          <div>
+            <a href="web-design/cert5.jpg" target="_blank">
+              <img src="web-design/cert5.jpg" alt="Certificate 5" class="cert-img" />
+            </a>
+            <h3>Certificate 5</h3>
+            <p>Certified Track</p>
+          </div>
+        </div>
+
+        <div class="cert-box">
+          <div>
+            <a href="web-design/cert6.jpg" target="_blank">
+              <img src="web-design/cert6.jpg" alt="Certificate 6" class="cert-img" />
+            </a>
+            <h3>Certificate 6</h3>
+            <p>Certified Track</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-box">
+        <p>
+          <strong>Web Designer</strong> — AM Cafe website was designed by Eng/Ahmed Nayal Abdelbaki Mady.
+          <span>(أحمد نايل عبد الباقي ماضي)</span>
+        </p>
+        <a href="Caffe/index.html" class="btn">Open AM Cafe</a>
+      </div>
+    </section>
+
+    <footer>
+      Design by Eng/Ahmed Nayal Abdelbaki Mady — أحمد نايل عبد الباقي ماضي
+    </footer>
+  </div>
+</body>
+</html>
