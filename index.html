@@ -1,19 +1,18 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Eng/Ahmed Nayal Abdelbaki Mady — Portfolio</title>
+  <title>Eng. Ahmed Mady | Front-End Developer</title>
   <style>
     :root {
-      --bg-main: #0f0d0a;
-      --bg-card: #191510;
-      --bg-card-soft: #201b14;
-      --gold: #d49b35;
-      --gold-light: #e5b55a;
-      --text-main: #f4efe6;
-      --text-muted: #b8afa0;
-      --border-color: rgba(212, 155, 53, 0.24);
+      --bg-color: #0b0c10;
+      --card-bg: #14161f;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --accent: #d49b35;
+      --accent-hover: #e5ad45;
+      --border-color: rgba(212, 155, 53, 0.25);
     }
 
     * {
@@ -23,293 +22,181 @@
     }
 
     body {
-      background-color: var(--bg-main);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-color);
       color: var(--text-main);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Tahoma, Arial, sans-serif;
       line-height: 1.6;
-      padding: 20px 14px 40px;
+      padding: 24px 16px 60px;
     }
 
     .container {
-      max-width: 720px;
+      max-width: 920px;
       margin: 0 auto;
     }
 
-    .card {
-      background: linear-gradient(180deg, var(--bg-card) 0%, #14110c 100%);
-      border: 1px solid var(--border-color);
-      border-radius: 18px;
-      padding: 22px 18px;
-      margin-bottom: 18px;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
-    }
-
-    .hero {
+    header {
       text-align: center;
+      padding: 28px 16px 36px;
+      border-bottom: 1px solid var(--border-color);
+      margin-bottom: 32px;
     }
 
-    .badge {
-      display: inline-block;
-      background-color: rgba(212, 155, 53, 0.14);
-      border: 1px solid rgba(212, 155, 53, 0.45);
-      color: var(--gold-light);
-      padding: 5px 14px;
-      border-radius: 999px;
-      font-size: 0.9rem;
+    .avatar {
+      width: 124px;
+      height: 124px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--accent);
+      margin-bottom: 16px;
+      background-color: var(--card-bg);
+    }
+
+    h1 {
+      font-size: 1.85rem;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      color: var(--accent);
       font-weight: 600;
       margin-bottom: 14px;
     }
 
-    .profile-photo {
-      width: 96px;
-      height: 96px;
-      object-fit: cover;
-      border-radius: 50%;
-      border: 2px solid var(--gold);
-      margin: 0 auto 12px;
-      display: block;
+    .bio {
+      max-width: 640px;
+      margin: 0 auto;
+      color: var(--text-muted);
+      font-size: 0.98rem;
     }
 
-    h1 {
-      font-size: 1.65rem;
+    section {
+      margin-bottom: 36px;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      color: var(--accent);
+      margin-bottom: 16px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .diploma-box {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+
+    .diploma-title {
+      font-size: 1.08rem;
       font-weight: 700;
       color: var(--text-main);
       margin-bottom: 4px;
     }
 
-    .arabic-name {
-      direction: rtl;
-      font-size: 1.05rem;
-      color: var(--gold-light);
-      margin-bottom: 10px;
-      font-weight: 600;
-    }
-
-    .bio {
+    .diploma-meta {
       color: var(--text-muted);
-      font-size: 0.98rem;
-      max-width: 520px;
-      margin: 0 auto;
-    }
-
-    h2 {
-      font-size: 1.2rem;
-      color: var(--gold-light);
-      margin-bottom: 16px;
-      font-weight: 700;
-    }
-
-    .diploma-box {
-      background-color: var(--bg-card-soft);
-      border: 1px solid rgba(212, 155, 53, 0.28);
-      border-left: 4px solid var(--gold);
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin-bottom: 18px;
-    }
-
-    .diploma-box h3 {
-      font-size: 1.02rem;
-      color: var(--text-main);
-      margin-bottom: 3px;
-    }
-
-    .diploma-box p {
-      font-size: 0.88rem;
-      color: var(--text-muted);
+      font-size: 0.92rem;
     }
 
     .certs-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 14px;
-      margin-bottom: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
     }
 
-    .cert-box {
-      background-color: var(--bg-card-soft);
-      border: 1px solid rgba(212, 155, 53, 0.22);
-      border-radius: 14px;
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
+    .cert-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      overflow: hidden;
+      padding: 10px;
     }
 
-    .cert-img {
+    .cert-card img {
       width: 100%;
-      height: 175px;
-      object-fit: cover;
-      border-radius: 10px;
-      border: 1px solid rgba(212, 155, 53, 0.25);
-      margin-bottom: 10px;
+      height: auto;
+      border-radius: 8px;
       display: block;
     }
 
-    .cert-box h3 {
-      font-size: 0.98rem;
-      color: var(--text-main);
-      margin-bottom: 4px;
+    .project-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 20px;
     }
 
-    .cert-box p {
-      font-size: 0.86rem;
-      color: var(--text-muted);
+    .project-card h3 {
+      font-size: 1.2rem;
       margin-bottom: 8px;
     }
 
-    .verify-link {
-      display: inline-block;
-      color: var(--gold-light);
-      font-size: 0.84rem;
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    .verify-link:hover {
-      text-decoration: underline;
-    }
-
-    .project-box {
-      background-color: var(--bg-card-soft);
-      border: 1px solid rgba(212, 155, 53, 0.25);
-      border-left: 4px solid var(--gold);
-      border-radius: 14px;
-      padding: 16px;
-    }
-
-    .project-box p {
-      color: var(--text-main);
-      font-size: 0.95rem;
-      margin-bottom: 14px;
-    }
-
-    .project-box p span {
-      direction: rtl;
-      display: inline-block;
+    .project-card p {
       color: var(--text-muted);
+      margin-bottom: 16px;
+      font-size: 0.95rem;
     }
 
     .btn {
       display: inline-block;
-      background-color: var(--gold);
-      color: #141009;
+      background-color: var(--accent);
+      color: #0b0c10;
       text-decoration: none;
       font-weight: 700;
-      font-size: 0.92rem;
-      padding: 10px 18px;
-      border-radius: 10px;
+      padding: 10px 20px;
+      border-radius: 8px;
       transition: background-color 0.2s ease;
     }
 
     .btn:hover {
-      background-color: var(--gold-light);
-    }
-
-    footer {
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.86rem;
-      margin-top: 22px;
-      direction: rtl;
+      background-color: var(--accent-hover);
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <section class="card hero">
-      <div class="badge">Eng/Ahmed Nayal Abdelbaki Mady</div>
-      <img src="my-photo.jpg" alt="Ahmed Nayal Abdelbaki Mady" class="profile-photo" onerror="this.style.display='none'" />
-      <h1>Eng/Ahmed Nayal Abdelbaki Mady</h1>
-      <div class="arabic-name">أحمد نايل عبد الباقي ماضي</div>
-      <p class="bio">Web Designer building clean and responsive websites with HTML &amp; CSS.</p>
-    </section>
+    <header>
+      <img src="my-photo.jpg" alt="Eng. Ahmed Mady" class="avatar" />
+      <h1>Eng. Ahmed Mady</h1>
+      <div class="subtitle">Front-End Web Developer (HTML &amp; CSS)</div>
+      <p class="bio">
+        Building clean, responsive web interfaces and practical front-end projects with continuous focus on layout precision and user experience.
+      </p>
+    </header>
 
-    <section class="card" id="certificates">
-      <h2>Certificates</h2>
-
+    <section>
+      <h2>Professional Diploma</h2>
       <div class="diploma-box">
-        <h3>Professional Diploma</h3>
-        <p>Diploma</p>
-      </div>
-
-      <div class="certs-grid">
-        <div class="cert-box">
-          <div>
-            <a href="cert1.jpg" target="_blank">
-              <img src="cert1.jpg" alt="Certificate 1" class="cert-img" />
-            </a>
-            <h3>Legacy Responsive Web Design V8</h3>
-            <p>freeCodeCamp • November 2026</p>
-          </div>
-          <a href="https://freecodecamp.org/certification/fcc-dcdd923a-a8d8-4551-b71b-2d70c0d53fe4/responsive-web-design" target="_blank" class="verify-link">
-            Official Verification 🔗
-          </a>
-        </div>
-
-        <div class="cert-box">
-          <div>
-            <a href="cert2.jpg" target="_blank">
-              <img src="cert2.jpg" alt="Certificate 2" class="cert-img" />
-            </a>
-            <h3>Certificate 2</h3>
-            <p>Certified Track</p>
-          </div>
-        </div>
-
-        <div class="cert-box">
-          <div>
-            <a href="cert3.jpg" target="_blank">
-              <img src="cert3.jpg" alt="Certificate 3" class="cert-img" />
-            </a>
-            <h3>Certificate 3</h3>
-            <p>Certified Track</p>
-          </div>
-        </div>
-
-        <div class="cert-box">
-          <div>
-            <a href="cert4.jpg" target="_blank">
-              <img src="cert4.jpg" alt="Certificate 4" class="cert-img" />
-            </a>
-            <h3>Certificate 4</h3>
-            <p>Certified Track</p>
-          </div>
-        </div>
-
-        <div class="cert-box">
-          <div>
-            <a href="cert5.jpg" target="_blank">
-              <img src="cert5.jpg" alt="Certificate 5" class="cert-img" />
-            </a>
-            <h3>Certificate 5</h3>
-            <p>Certified Track</p>
-          </div>
-        </div>
-
-        <div class="cert-box">
-          <div>
-            <a href="cert6.jpg" target="_blank">
-              <img src="cert6.jpg" alt="Certificate 6" class="cert-img" />
-            </a>
-            <h3>Certificate 6</h3>
-            <p>Certified Track</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-box">
-        <p>
-          <strong>Web Designer</strong> — AM Cafe website was designed by Eng/Ahmed Nayal Abdelbaki Mady.
-          <span>(أحمد نايل عبد الباقي ماضي)</span>
-        </p>
-        <a href="Caffe/index.html" class="btn">Open AM Cafe</a>
+        <div class="diploma-title">Online Professional Diploma in Web Development</div>
+        <div class="diploma-meta">Completed in 2026 &bull; Front-End &amp; Web Foundations</div>
       </div>
     </section>
 
-    <footer>
-      Design by Eng/Ahmed Nayal Abdelbaki Mady — أحمد نايل عبد الباقي ماضي
-    </footer>
+    <section>
+      <h2>Certificates</h2>
+      <div class="certs-grid">
+        <div class="cert-card"><img src="cert1.jpg" alt="Certificate 1" /></div>
+        <div class="cert-card"><img src="cert2.jpg" alt="Certificate 2" /></div>
+        <div class="cert-card"><img src="cert3.jpg" alt="Certificate 3" /></div>
+        <div class="cert-card"><img src="cert4.jpg" alt="Certificate 4" /></div>
+        <div class="cert-card"><img src="cert5.jpg" alt="Certificate 5" /></div>
+        <div class="cert-card"><img src="cert6.jpg" alt="Certificate 6" /></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Featured Project</h2>
+      <div class="project-card">
+        <h3>AM Cafe</h3>
+        <p>
+          Concept cafe web page designed and built with HTML and CSS.
+        </p>
+        <a href="Caffe.html" class="btn">Open AM Cafe</a>
+      </div>
+    </section>
   </div>
 </body>
 </html>
